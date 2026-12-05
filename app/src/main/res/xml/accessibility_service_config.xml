@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Deliberately minimal: no events, no gestures, no key filtering, LinkedIn only.
+     The service is queried on demand when the user taps "Read Post". -->
+<accessibility-service xmlns:android="http://schemas.android.com/apk/res/android"
+    android:accessibilityFeedbackType="feedbackGeneric"
+    android:accessibilityFlags="flagRetrieveInteractiveWindows"
+    android:canRetrieveWindowContent="true"
+    android:description="@string/a11y_service_description"
+    android:packageNames="com.linkedin.android"
+    android:notificationTimeout="500" />

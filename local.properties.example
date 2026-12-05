@@ -1,0 +1,7 @@
+# Copy to local.properties (git-ignored) and adjust. Android Studio adds sdk.dir automatically.
+# sdk.dir=/path/to/Android/sdk
+
+# Base URL of YOUR CommentX backend (must be https in release builds).
+# Emulator -> host machine's localhost is 10.0.2.2 (cleartext allowed only for 10.0.2.2/localhost).
+COMMENTX_BASE_URL=https://your-backend.example.com/
+COMMENTX_SUPPORT_EMAIL=support@your-domain.example

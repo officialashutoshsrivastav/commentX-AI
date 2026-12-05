@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">CommentX AI</string>
+    <string name="overlay_channel_name">Floating assistant</string>
+    <string name="capture_channel_name">Screen capture</string>
+    <string name="overlay_notification_title">CommentX AI is ready</string>
+    <string name="overlay_notification_text">Tap the floating bubble while viewing a LinkedIn post.</string>
+    <string name="overlay_notification_stop">Stop</string>
+    <string name="capture_notification_title">Capturing your screen once</string>
+    <string name="capture_notification_text">One screenshot, read on this device. Nothing is stored.</string>
+    <string name="bubble_description">CommentX AI assistant. Double tap to open.</string>
+    <string name="a11y_service_label">CommentX AI post reader</string>
+    <string name="a11y_service_description">Optional. When you tap Read Post in the CommentX AI bubble, this reads the text currently visible in the LinkedIn app so comments can be suggested. It never clicks, types, scrolls or posts anything, and only runs for LinkedIn.</string>
+</resources>
